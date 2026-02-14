@@ -1,0 +1,29 @@
+@WebApplication3_HostAddress = https://localhost:7044
+
+GET {{WebApplication3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+ 
+
+POST {{WebApplication3_HostAddress}}/weatherforecast/order
+Content-Type: application/json
+
+{
+
+"OrderId":"1",
+"ShippingAddress": {
+  "ZipCode":"232222"
+},
+"Items":[
+  {"Quantity":12332},
+  {"Quantity":1322}
+]
+
+
+}
+
+###
+ 

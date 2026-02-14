@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CommonDto/CommonDto.csproj" />
+  <Project Path="WebApplication3/WebApplication3.csproj" />
+</Solution>
